@@ -1,0 +1,10 @@
+{
+  "appId": "it.studioab.app",
+  "appName": "Studio AB",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_ab", "iconColor": "#e0475f" }
+  }
+}
